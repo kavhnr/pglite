@@ -1,5 +1,12 @@
 # @electric-sql/pglite-age
 
+## 0.1.3
+
+### Patch Changes
+
+- Updated dependencies [1109eab]
+  - @electric-sql/pglite@0.6.3
+
 ## 0.1.2
 
 ### Patch Changes

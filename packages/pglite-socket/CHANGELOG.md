@@ -1,5 +1,19 @@
 # @electric-sql/pglite-socket
 
+## 0.3.3
+
+### Patch Changes
+
+- Updated dependencies [1109eab]
+  - @electric-sql/pglite@0.6.3
+  - @electric-sql/pglite-age@0.1.3
+  - @electric-sql/pglite-pg_hashids@0.1.3
+  - @electric-sql/pglite-pg_ivm@0.1.3
+  - @electric-sql/pglite-pg_textsearch@0.1.3
+  - @electric-sql/pglite-pg_uuidv7@0.1.3
+  - @electric-sql/pglite-pgtap@0.1.3
+  - @electric-sql/pglite-pgvector@0.1.3
+
 ## 0.3.2
 
 ### Patch Changes
